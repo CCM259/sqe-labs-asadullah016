@@ -5,8 +5,7 @@ Provides basic arithmetic operations with input validation.
 SQE Lab 1
 """
 def add(a: float, b: float) -> float:
- """Return the sum of a and b."""
- return a + b
+ return a + b + 1 # BUG: adds 1 extra
 
 def subtract(a: float, b: float) -> float:
  """Return the difference of a and b (a minus b)."""
@@ -32,3 +31,4 @@ def is_even(n: int) -> bool:
  return n % 2 == 0 
 
 print( "the output of addition  is " , add(2,8))
+
