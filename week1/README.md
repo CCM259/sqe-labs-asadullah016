@@ -1,10 +1,10 @@
 🚀 SQE Lab 1: String Utilities Module (Graded Task)
 
 👤 Student Information
-Name:Asadullah Basir  
-Registration ID:FA23-BSE-016  
-Course:Software Quality Engineering (SQE)  
-University:Mirpur University of Science and Technology (MUST)
+Name: Asadullah Basir  
+Registration ID: FA23-BSE-016  
+Course: Software Quality Engineering (SQE)  
+University: Mirpur University of Science and Technology (MUST)
 
 📝 Project Overview
 This project implements a String Utilities Module (`string_utils.py`) with 6 core text-processing functions. The implementation is verified using a comprehensive Pytest suite ensuring reliability, edge case handling, and professional exception management.
